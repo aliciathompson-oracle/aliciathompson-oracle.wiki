@@ -1,1 +1,1 @@
-Welcome to the aliciathompson-oracle wiki!
+Welcome to VMUG Brisbane post Event Oracle Resources wiki!
