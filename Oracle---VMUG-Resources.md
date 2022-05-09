@@ -1,7 +1,21 @@
 
+![](https://github.com/aliciathompson-oracle/aliciathompson-oracle/blob/main/Screen%20Shot%202022-05-09%20at%2011.29.16%20am.png)
 
+Welcome! Thanks for your participation in the VMUG Brisbane event! Below you can find valuable resources about Oracle Cloud, especially Oracle VMware Cloud Service. We also leave our contact information to keep in touch.
 
-Welcome to the aliciathompson-oracle wiki!
+## **Key Contacts**
+
+**Alicia Thompson**
+Principal Cloud Architect / E-mail: [alicia.thompson@oracle.com](alicia.thompson@oracle.com)
+
+**Alysson Souza**
+Cloud Specialist Engineer / E-mail: [alysson.souza@oracle.com](alysson.souza@oracle.com)
+
+**Rhys Selby**
+Cloud Sales Representative OD Prime / E-mail: [rhys.selby@oracle.com](rhys.selby@oracle.com) 
+
+**Heitor Hilberto**
+Oracle Digital Cloud Sales Representative Role / E-mail: [heitor.hilberto@oracle.com](heitor.hilberto@oracle.com)
 
 ## Oracle VMware Solution
 
