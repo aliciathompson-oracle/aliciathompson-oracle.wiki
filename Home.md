@@ -1,1 +1,1 @@
-Welcome to VMUG Brisbane post Event Oracle Resources wiki!
+Welcome to VMUG USERCON Event Oracle Resources wiki!
