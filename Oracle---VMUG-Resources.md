@@ -33,6 +33,7 @@ Cloud Solutions Architect - ODP / E-mail: [munish.mahindru@oracle.com](munish.ma
 * [Oracle Cloud VMware Solution features](https://www.oracle.com/cloud/compute/vmware/#reach)
 * [Oracle VMware Documentation](https://docs.oracle.com/en-us/iaas/Content/VMware/home.htm)
 * [Oracle Cloud VMware Solution - Release notes](https://docs.public.oneportal.content.oci.oraclecloud.com/en-us/iaas/releasenotes/services/oracle-cloud-vmware-solution/)
+* [VMware Tanzu support for Oracle Cloud VMware Solution](https://blogs.oracle.com/cloud-infrastructure/post/vmware-tanzu-support-for-oracle-cloud-vmware-solution)
 
 ## VMware Resources
 
@@ -43,6 +44,12 @@ Here are some resources that will help you get started with the OCVS quickly.
 * [VMware E-Book: Getting Started with Oracle Cloud VMware Solution](https://www.vmware.com/content/dam/digitalmarketing/vmware/en/pdf/docs/vmw-getting-started-with-oracle-cloud-vmware-solution-ebook.pdf)                 
 
 * [OCVS Hands-on LAB](https://labs.hol.vmware.com/HOL/catalogs/lab/9582)
+
+### Reference Architecture
+
+* [Oracle Cloud VMware Solution – Networking Reference Architecture](https://blogs.vmware.com/cloud/2021/04/28/oracle-cloud-vmware-solution-networking-reference-architecture/)
+
+* [Horizon on Oracle Cloud VMware Solution Architecture](https://techzone.vmware.com/resource/horizon-oracle-cloud-vmware-solution-architecture)
 
 ## Get started with Oracle Always-Free 
 
@@ -59,17 +66,3 @@ Here are some resources that will help you get started with the OCVS quickly.
 ## OCI Featured Workshop
 
 * [Get Started with OCI Core Services](https://apexapps.oracle.com/pls/apex/dbpm/r/livelabs/view-workshop?p180_id=648)
-
-## VMware Resources
-
-###  Getting Started with OCVS 
-
-Here are some resources that will help you get started with the OCVS quickly.
-
-* [VMware E-Book: Getting Started with Oracle Cloud VMware Solution](https://www.vmware.com/content/dam/digitalmarketing/vmware/en/pdf/docs/vmw-getting-started-with-oracle-cloud-vmware-solution-ebook.pdf)                 
-
-* [OCVS Hands-on LAB](https://labs.hol.vmware.com/HOL/catalogs/lab/9582)
-
-### Reference Architecture
-
-[Oracle Cloud VMware Solution – Networking Reference Architecture](Oracle Cloud VMware Solution – Networking Reference Architecture)
