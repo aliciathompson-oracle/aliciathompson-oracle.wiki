@@ -1,27 +1,48 @@
 
 ![](https://github.com/aliciathompson-oracle/aliciathompson-oracle/blob/main/Screen%20Shot%202022-05-09%20at%2011.29.16%20am.png)
 
-Welcome! Thanks for your participation in the VMUG Brisbane event! Below you can find valuable resources about Oracle Cloud, especially Oracle VMware Cloud Service. We also leave our contact information to keep in touch.
+Welcome! Thanks for your participation in the VMUG USERCON event! Below you can find valuable resources about Oracle Cloud, especially Oracle VMware Cloud Service. We also leave our contact information to keep in touch.
 
 ## **Key Contacts**
+
+
+**Jason Grogan**
+Director, Cloud Engineering, Infrastructure & Security / E-mail: [jason.grogan@oracle.com](jason.grogan@oracle.com)
+
+**Barjinder Singh**
+Master Principal Cloud Architect (OCVS) / E-mail: [barjinder.s.singh@oracle.com](barjinder.s.singh@oracle.com)
 
 **Alicia Thompson**
 Principal Cloud Architect / E-mail: [alicia.thompson@oracle.com](alicia.thompson@oracle.com)
 
+**Kaustubh Mittal**
+Cloud Architect - COE - OCVS / E-mail: [kaustubh.mittal@oracle.com](kaustubh.mittal@oracle.com)
+
 **Alysson Souza**
 Cloud Specialist Engineer / E-mail: [alysson.souza@oracle.com](alysson.souza@oracle.com)
 
-**Rhys Selby**
-Cloud Sales Representative OD Prime / E-mail: [rhys.selby@oracle.com](rhys.selby@oracle.com) 
+**Adam Szynkowski**
+Cloud Infrastructure Specialist / E-mail: [adam.szynkowski@oracle.com](adam.szynkowski@oracle.com)
 
-**Heitor Hilberto**
-Oracle Digital Cloud Sales Representative Role / E-mail: [heitor.hilberto@oracle.com](heitor.hilberto@oracle.com)
+**Munish Mahindru**
+Cloud Solutions Architect - ODP / E-mail: [munish.mahindru@oracle.com](munish.mahindru@oracle.com)
+
 
 ## Oracle VMware Solution
 
 * [Oracle Cloud VMware Solution features](https://www.oracle.com/cloud/compute/vmware/#reach)
 * [Oracle VMware Documentation](https://docs.oracle.com/en-us/iaas/Content/VMware/home.htm)
 * [Oracle Cloud VMware Solution - Release notes](https://docs.public.oneportal.content.oci.oraclecloud.com/en-us/iaas/releasenotes/services/oracle-cloud-vmware-solution/)
+
+## VMware Resources
+
+###  Getting Started with OCVS 
+
+Here are some resources that will help you get started with the OCVS quickly.
+
+* [VMware E-Book: Getting Started with Oracle Cloud VMware Solution](https://www.vmware.com/content/dam/digitalmarketing/vmware/en/pdf/docs/vmw-getting-started-with-oracle-cloud-vmware-solution-ebook.pdf)                 
+
+* [OCVS Hands-on LAB](https://labs.hol.vmware.com/HOL/catalogs/lab/9582)
 
 ## Get started with Oracle Always-Free 
 
@@ -48,3 +69,7 @@ Here are some resources that will help you get started with the OCVS quickly.
 * [VMware E-Book: Getting Started with Oracle Cloud VMware Solution](https://www.vmware.com/content/dam/digitalmarketing/vmware/en/pdf/docs/vmw-getting-started-with-oracle-cloud-vmware-solution-ebook.pdf)                 
 
 * [OCVS Hands-on LAB](https://labs.hol.vmware.com/HOL/catalogs/lab/9582)
+
+### Reference Architecture
+
+[Oracle Cloud VMware Solution – Networking Reference Architecture](Oracle Cloud VMware Solution – Networking Reference Architecture)
