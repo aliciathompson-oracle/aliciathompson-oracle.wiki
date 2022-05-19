@@ -51,6 +51,8 @@ Here are some resources that will help you get started with the OCVS quickly.
 
 * [Horizon on Oracle Cloud VMware Solution Architecture](https://techzone.vmware.com/resource/horizon-oracle-cloud-vmware-solution-architecture)
 
+* [Oracle Cloud VMware Solution – Reference Architecture](https://www.vmware.com/content/dam/digitalmarketing/vmware/en/pdf/cloud/vmware-ocvs-network-layout-reference-architecture-for-vsphere.pdf)
+
 ## Get started with Oracle Always-Free 
 
 * [Sign-up to Oracle Cloud](https://signup.cloud.oracle.com/?sourceType=_ref_coc-asset-opcSignIn&language=en_US)
