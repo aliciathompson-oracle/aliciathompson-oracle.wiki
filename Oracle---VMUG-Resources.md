@@ -45,6 +45,8 @@ Here are some resources that will help you get started with the OCVS quickly.
 
 * [OCVS Hands-on LAB](https://labs.hol.vmware.com/HOL/catalogs/lab/9582)
 
+*[OCVS How-To Guides](https://docs.oracle.com/search/?q=VMware&category=en%2Flearn) 
+
 ### Reference Architecture
 
 * [Oracle Cloud VMware Solution – Networking Reference Architecture](https://blogs.vmware.com/cloud/2021/04/28/oracle-cloud-vmware-solution-networking-reference-architecture/)
