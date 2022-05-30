@@ -34,6 +34,7 @@ Cloud Solutions Architect - ODP / E-mail: [munish.mahindru@oracle.com](munish.ma
 * [Oracle VMware Documentation](https://docs.oracle.com/en-us/iaas/Content/VMware/home.htm)
 * [Oracle Cloud VMware Solution - Release notes](https://docs.public.oneportal.content.oci.oraclecloud.com/en-us/iaas/releasenotes/services/oracle-cloud-vmware-solution/)
 * [VMware Tanzu support for Oracle Cloud VMware Solution](https://blogs.oracle.com/cloud-infrastructure/post/vmware-tanzu-support-for-oracle-cloud-vmware-solution)
+* [OCVS How-To Guides](https://docs.oracle.com/search/?q=VMware&category=en%2Flearn) 
 
 ## VMware Resources
 
@@ -45,7 +46,7 @@ Here are some resources that will help you get started with the OCVS quickly.
 
 * [OCVS Hands-on LAB](https://labs.hol.vmware.com/HOL/catalogs/lab/9582)
 
-*[OCVS How-To Guides](https://docs.oracle.com/search/?q=VMware&category=en%2Flearn) 
+* [Youtube Playlist - Oracle Cloud VMware Solution](https://www.youtube.com/playlist?list=PLNOz1mVhDkG474CwgN3TRTQWyZl8ZD7G7)
 
 ### Reference Architecture
 
