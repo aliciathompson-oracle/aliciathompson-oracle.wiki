@@ -18,6 +18,9 @@ Principal Cloud Architect / E-mail: [alicia.thompson@oracle.com](alicia.thompson
 **Kaustubh Mittal**
 Cloud Architect - COE - OCVS / E-mail: [kaustubh.mittal@oracle.com](kaustubh.mittal@oracle.com)
 
+**Barbara Rabinowicz**
+Oracle Cloud Infrastructure Specialist / E-mail: [barbara.rabinowicz@oracle.com](barbara.rabinowicz@oracle.com)
+
 **Alysson Souza**
 Cloud Specialist Engineer / E-mail: [alysson.souza@oracle.com](alysson.souza@oracle.com)
 
@@ -27,6 +30,9 @@ Cloud Infrastructure Specialist / E-mail: [adam.szynkowski@oracle.com](adam.szyn
 **Munish Mahindru**
 Cloud Solutions Architect - ODP / E-mail: [munish.mahindru@oracle.com](munish.mahindru@oracle.com)
 
+**Terry Lehpamer**
+Cloud Solutions Architect / E-mail: [terry.lehpamer@oracle.com](terry.lehpamer@oracle.com)
+
 
 ## Oracle VMware Solution
 
@@ -35,6 +41,7 @@ Cloud Solutions Architect - ODP / E-mail: [munish.mahindru@oracle.com](munish.ma
 * [Oracle Cloud VMware Solution - Release notes](https://docs.public.oneportal.content.oci.oraclecloud.com/en-us/iaas/releasenotes/services/oracle-cloud-vmware-solution/)
 * [VMware Tanzu support for Oracle Cloud VMware Solution](https://blogs.oracle.com/cloud-infrastructure/post/vmware-tanzu-support-for-oracle-cloud-vmware-solution)
 * [OCVS How-To Guides](https://docs.oracle.com/search/?q=VMware&category=en%2Flearn) 
+* [Solution Playbooks and ISV Partner Related Documentation at Oracle Architecture Center](https://docs-uat.us.oracle.com/solutions/?q=VMware&cType=reference-architectures%2Csolution-playbook%2Cbuilt-deployed&sort=date-desc&lang=en)
 
 ## VMware Resources
 
