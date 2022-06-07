@@ -122,10 +122,12 @@ Cloud Solutions Architect / E-mail: [terry.lehpamer@oracle.com](terry.lehpamer@o
 
 * [Sign-up to Oracle Cloud](https://signup.cloud.oracle.com/?sourceType=_ref_coc-asset-opcSignIn&language=en_US)
 
-##  **Oracle Cloud Lift and Shift Services**
+##  **Oracle Cloud Lift Services**
 
 * [Lift and Shift](https://www.oracle.com/cloud/cloud-lift/?source=CSIpage0621&intcmp=CSIpage0621)
+* [FAQ Oracle Cloud Lift Services](https://www.oracle.com/au/a/ocom/docs/cloud/faq-oracle-cloud-lift.pdf)
 
 ## OCI Featured Workshop
 
 * [Get Started with OCI Core Services](https://apexapps.oracle.com/pls/apex/dbpm/r/livelabs/view-workshop?p180_id=648)
+
