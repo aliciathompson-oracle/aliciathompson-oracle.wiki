@@ -21,9 +21,6 @@ Cloud Architect - COE - OCVS / E-mail: [kaustubh.mittal@oracle.com](kaustubh.mit
 **Barbara Rabinowicz**
 Oracle Cloud Infrastructure Specialist / E-mail: [barbara.rabinowicz@oracle.com](barbara.rabinowicz@oracle.com)
 
-**Alysson Souza**
-Cloud Specialist Engineer / E-mail: [alysson.souza@oracle.com](alysson.souza@oracle.com)
-
 **Adam Szynkowski**
 Cloud Infrastructure Specialist / E-mail: [adam.szynkowski@oracle.com](adam.szynkowski@oracle.com)
 
