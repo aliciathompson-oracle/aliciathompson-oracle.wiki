@@ -1,7 +1,7 @@
 
 ![](https://github.com/aliciathompson-oracle/aliciathompson-oracle/blob/main/Screen%20Shot%202022-05-09%20at%2011.29.16%20am.png)
 
-Welcome! Thanks for your participation in the VMUG USERCON event! Below you can find valuable resources about Oracle Cloud, especially Oracle VMware Cloud Service. We also leave our contact information to keep in touch.
+Welcome! Thanks for your participation in the VMUG event! Below you can find valuable resources about Oracle Cloud, especially Oracle VMware Cloud Service. We also leave our contact information to keep in touch.
 
 ## **Key Contacts**
 
