@@ -18,9 +18,6 @@ Principal Cloud Architect / E-mail: [alicia.thompson@oracle.com](alicia.thompson
 **Kaustubh Mittal**
 Cloud Architect - COE - OCVS / E-mail: [kaustubh.mittal@oracle.com](kaustubh.mittal@oracle.com)
 
-**Barbara Rabinowicz**
-Oracle Cloud Infrastructure Specialist / E-mail: [barbara.rabinowicz@oracle.com](barbara.rabinowicz@oracle.com)
-
 **Adam Szynkowski**
 Cloud Infrastructure Specialist / E-mail: [adam.szynkowski@oracle.com](adam.szynkowski@oracle.com)
 
